@@ -1,16 +1,20 @@
-### Hi there 👋
-Area dedicated to coding related problems. 
-<!--
-**Sh1v4mKum4r/Sh1v4mKum4r** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Shivam Kumar Arya
 
-Here are some ideas to get you started:
+CS undergrad at **VIT Chennai** (graduating 2027). I build complete systems: real-time backends, ML models with honest evaluations, and robots that run on real hardware. I'm looking for **SDE and ML engineering** roles.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured work
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**multiplayergames.in**](https://multiplayergames.in) · [code](https://github.com/Sh1v4mKum4r/website) | Live platform hosting ~14 real-time multiplayer browser games with a server-authoritative leaderboard | React, Vite, Node.js, Socket.IO, SQLite |
+| [**PARITY**](https://github.com/Sh1v4mKum4r/parity) | Online variable-order Markov model that learns a player's routes in play: 83.6% top-1 next-room accuracy vs 60.0% for a first-order baseline | Python, Godot 4, WebGL2 |
+| [**Friday**](https://github.com/Sh1v4mKum4r/friday) | Always-on desktop AI assistant: Rust core + FastAPI backend, provider-agnostic LLM router, custom MCP client with 13 servers, 200+ tests | Rust, Python, FastAPI, MCP |
+| [**RegTech Compliance Engine**](https://github.com/Sh1v4mKum4r/regtech-compliance-engine) · [ML layer](https://github.com/Sh1v4mKum4r/ai-compliance-monitor) | MiFID II transaction validation with anomaly detection and SHAP-explained violation prediction | Python, C++17, scikit-learn, React, Docker |
+
+### Toolbox
+**Languages:** Python · TypeScript · Java · C++ · SQL · Bash
+**Backend:** FastAPI · Node.js / Express · Socket.IO · REST · Docker · GitHub Actions
+**ML:** scikit-learn · XGBoost · SHAP · OpenCV · ONNX · local LLMs
+**Systems:** Linux (Arch) · ROS 1 · Raspberry Pi · PID control
+
+[LinkedIn](https://linkedin.com/in/shivam-kumar-arya-2057b1193/) · [multiplayergames.in](https://multiplayergames.in)
